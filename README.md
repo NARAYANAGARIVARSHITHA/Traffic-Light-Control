@@ -1,0 +1,1 @@
+This project implements a Traffic Light Controller designed to regulate vehicle movement at road intersections by displaying red, yellow, and green signals. The controller is modeled using a Finite State Machine (FSM) to ensure safe and orderly traffic flow.
