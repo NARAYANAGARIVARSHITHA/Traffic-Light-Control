@@ -1,0 +1,31 @@
+# Cadence Genus(TM) Synthesis Solution, Version 19.13-s073_1, built Mar 20 2020 14:06:16
+
+# Date: Thu Dec 18 10:18:53 2025
+# Host: vlsi012.iittp.ac.in (x86_64 w/Linux 3.10.0-1160.99.1.el7.x86_64) (6cores*12cpus*1physical cpu*Intel(R) Xeon(R) W-1350 @ 3.30GHz 12288KB)
+# OS:   CentOS Linux release 7.9.2009 (Core)
+
+read_sdc input_constarints.sdc
+read
+read_libs /home/Cad_Tools/installs/STRATUS201/tools.lnx86/joules/etc/rtls/tutorial/libraries/LIB/slow.lib
+read_hdl traffilight.v
+elaborate
+read_sdc input_constarints.sdc
+read_sdc input_constraints.sdc
+clear
+syn_generic
+clear
+syn_map
+clear
+report_gates
+syn_opt
+report_gate
+gui_show
+report_desgin
+report_design
+report_clocks
+write_hdl >traffilight_netlist.v
+write_hdl > traffilight_netlist.v
+write_sdc > output_constraints.sdc
+report_ports
+report_clocks
+report_ports
